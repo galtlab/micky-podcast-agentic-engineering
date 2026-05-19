@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "skill": {
+      "agentic-engineering-workflow": "allow",
+      "source-code-context": "allow",
+      "code-structure-cleanup": "allow",
+      "grep-loop-review-workflow": "allow"
+    }
+  }
+}
